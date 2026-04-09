@@ -1,0 +1,58 @@
+body{
+    background-color: #FAF4D3;
+    color:#0C1618;
+    font-family: "ShareTech";
+    margin:0;
+}
+@font-face {
+    font-family:"ShareTech" ;
+    src: url(ShareTech-Regular.ttf);
+}
+h1{
+    text-align: center;
+    background-color: #004643;
+    color:#FAF4D3;
+    margin:0;
+}
+p{
+    font-size: x-large;
+    padding:2%;
+}
+.ink{
+    color : red;
+}
+.border{
+    border-style:dotted;
+    border-color: #004643;
+    margin:2%;
+    padding:2%
+}
+
+.red{
+    width: 100px;
+    height: 100px;
+    background-color:red;
+    margin:5px;
+    display:inline-block;
+}
+.green{
+    width: 100px;
+    height: 100px;
+    background-color:green;
+    margin:5px;
+    display:inline-block;
+}
+.blue{
+    width: 100px;
+    height: 100px;
+    background-color:blue;
+    margin:5px;
+    display:inline-block;
+}
+.pink{
+    width: 100px;
+    height: 100px;
+    background-color:pink;
+    margin:5px;
+    display:inline-block;
+}
